@@ -1,0 +1,7 @@
+data/*.csv
+data/*.zip
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+.env
+.DS_Store
