@@ -1,0 +1,6 @@
+metodo_pago,total_pagos,porcentaje_participacion,monto_total,cuotas_promedio
+credit_card,76795,73.92,12542084.19,3.5
+boleto,19784,19.04,2869361.27,1.0
+voucher,5775,5.56,379436.87,1.0
+debit_card,1529,1.47,217989.79,1.0
+not_defined,3,0.0,0.0,1.0
